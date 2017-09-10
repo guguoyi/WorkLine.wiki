@@ -12,25 +12,25 @@ r读，         w写，      x执行
 ls -ldh 显示当前目录信息
 ls -li  查询文件的inode
 ***
-mkdir 创建目录
-mkdir -p 允许递归创建
-mkdir /tmp/a /tmp/b /tmp/c 允许同时创建多个目录
-pwd 显示当前所在目录
-rmdir 删除空目录，注意非空目录不能删除
-cp a.txt b.txt c.txt /home/a 
-cp -p 复制的时候保存文件的原有属性
-cp -r a.txt /root/jaden.txt 拷备并改名为jaden.txt
-mv /tmp/test /home/ 移动test到/home
-mv a.txt b.txt 将a.txt 改名为b.txt
-rm 删除文件
-rm -rf 强制删除目录
-touch a.txt 在当前目录创建文件
-cat -n 查看文件带行号
-tac 倒叙显示文件内容
-more 分页浏览， 按q 退出
-less 分页浏览，支持向上翻页 /search_key 支持搜索， n键查找下一个关键词所在位置。 page up 向上翻页，page down向下翻页
-head -n7 /etc/services 查看文件前7行. 默认是10行
-tail -n7 /etc/services 查看文件末尾7行
-tail -f 动态显示文件内容
+* mkdir 创建目录
+* mkdir -p 允许递归创建
+* mkdir /tmp/a /tmp/b /tmp/c 允许同时创建多个目录
+* pwd 显示当前所在目录
+* rmdir 删除空目录，注意非空目录不能删除
+* cp a.txt b.txt c.txt /home/a 
+* cp -p 复制的时候保存文件的原有属性
+* cp -r a.txt /root/jaden.txt 拷备并改名为jaden.txt
+* mv /tmp/test /home/ 移动test到/home
+* mv a.txt b.txt 将a.txt 改名为b.txt
+* rm 删除文件
+* rm -rf 强制删除目录
+* touch a.txt 在当前目录创建文件
+* cat -n 查看文件带行号
+* tac 倒叙显示文件内容
+* more 分页浏览， 按q 退出
+* less 分页浏览，支持向上翻页 /search_key 支持搜索， n键查找下一个关键词所在位置。 page up 向上翻页，page down向下翻页
+* head -n7 /etc/services 查看文件前7行. 默认是10行
+* tail -n7 /etc/services 查看文件末尾7行
+* tail -f 动态显示文件内容
 
 
