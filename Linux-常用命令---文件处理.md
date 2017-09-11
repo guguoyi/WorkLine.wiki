@@ -36,6 +36,11 @@ ls -li  查询文件的inode
 * 软链接 ln -s /etc/issue /tmp/issue.soft (所有人都有全部的操作权限，类似于Windows的快捷方式)
   1. lrwxrwxrwx  2. -> 指向源文件
 * 硬链接 ln /etc/issue /tmp/issue.hard 与 cp -p 的区别
-  硬链接文件可以与源文件进行同步更新
+  1. 硬链接文件可以与源文件进行同步更新
+  2. 源文件删了之后硬链接文件依然可以打开
+  3. 硬链接和源文件的INODE是一样的
+  4. 硬链接不能跨分区
+  5. 硬链接的源文件不能为目录
+
 
 
