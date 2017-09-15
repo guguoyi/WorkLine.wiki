@@ -57,4 +57,9 @@ ls -li  查询文件的inode
 ## chgrp 改变文件/目录的所有组  
    * chgrp lampbro /tmp/a
 
+## umsk
+  * umsk -S 查看用户的默认权限
+  * umsk 看到的是权限掩码
+  * 设置umsk值修改默认文件权限 例如创建默认权限为：rwxr-xr--(754) 修改umask值为 777-754=023 执行： umask 023 设置权限掩码
+
 
