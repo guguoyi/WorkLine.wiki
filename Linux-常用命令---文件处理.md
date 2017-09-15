@@ -51,5 +51,10 @@ ls -li  查询文件的inode
    * w 可以创建，删除文件
    * 有r就一定有x,如果之后r没有x则其他用户不能访问该目录
 
+## chown 修改文件的所有者
+   * 只有root才可以修改文件所有者 chown ua /tmp/a
+
+## chgrp 改变文件/目录的所有组  
+   * chgrp lampbro /tmp/a
 
 
