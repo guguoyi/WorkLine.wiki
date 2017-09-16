@@ -17,3 +17,7 @@
       }
   } 
   ````
+### 3.线程排队策略
+   1. 直接提交， 缓冲队列采用SynchronousQueue, 它将任务直接交给线程而不保持他们。 如果不存在可用于执行的线程，则试图把任务加入到缓冲队列将会失败，因此会创建一个新的线程来处理新添加的任务。newCachedThreadPool 采用的就是这种策略
+   2. 无界队列。 无效的maximumPoolSize. newFixedThreadPool
+   3. 有界队列。 有限的maximumPoolSize. 
