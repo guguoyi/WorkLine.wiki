@@ -81,6 +81,9 @@ ls -li  查询文件的inode
    2. -exec 将查找到的结果执行操作 find /etc -name a -exec ls -l {} \;
        * {} 表示对查找结果的替换
        * \ 表示将替换的结果 {} 作为 ls -l指令的参数 
+   3. -ok 可以对查找的结果进行操作，但是需要提示确认 find /etc -name a -ok rm -r {} \
+   4. find -inum 2222 根据文件inode进行文件查找
+     
    
 
 
