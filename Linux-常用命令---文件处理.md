@@ -76,5 +76,12 @@ ls -li  查询文件的inode
     2. -cmin 文件属性change
     3. -mmin 文件内容modify
 
+  * 文件查找链接符
+   1. -a并且 -o或者 find / -name a -a -type d
+   2. -exec 将查找到的结果执行操作 find /etc -name a -exec ls -l {} \;
+       * {} 表示对查找结果的替换
+       * \ 表示将替换的结果 {} 作为 ls -l指令的参数 
+   
+
 
 
