@@ -62,4 +62,13 @@ ls -li  查询文件的inode
   * umsk 看到的是权限掩码
   * 设置umsk值修改默认文件权限 例如创建默认权限为：rwxr-xr--(754) 修改umask值为 777-754=023 执行： umask 023 设置权限掩码
 
+## find
+  * find / -name a.txt 根据文件名字a.txt搜索文件
+  * find / -iname A  不区分大小写根据文件名字查找文件
+  * find / -size +204800 根据文件大小查找文件(+ > | - <) 
+       1. Note: 在linux中数据的最小存储单元文512B
+       2. 根据文件大小进行查找文件时要进行单位换算 例： 100M = 102400K = 202800B
+  * find /home -user along 根据用户名进行文件查找
+
+
 
