@@ -75,6 +75,7 @@ ls -li  查询文件的inode
     1. -amin 访问时间access
     2. -cmin 文件属性change
     3. -mmin 文件内容modify
+    4. -type f|d|l
 
   * 文件查找链接符
    1. -a并且 -o或者 find / -name a -a -type d
