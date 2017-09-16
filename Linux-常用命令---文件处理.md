@@ -69,6 +69,12 @@ ls -li  查询文件的inode
        1. Note: 在linux中数据的最小存储单元文512B
        2. 根据文件大小进行查找文件时要进行单位换算 例： 100M = 102400K = 202800B
   * find /home -user along 根据用户名进行文件查找
+  ***
+  * 根据文件属性查找
+    find /etc -cmin -5 (5 分钟之内被改变的文件)
+    1. -amin 访问时间access
+    2. -cmin 文件属性change
+    3. -mmin 文件内容modify
 
 
 
