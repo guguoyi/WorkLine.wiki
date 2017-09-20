@@ -84,6 +84,14 @@ ls -li  查询文件的inode
        * \ 表示将替换的结果 {} 作为 ls -l指令的参数 
    3. -ok 可以对查找的结果进行操作，但是需要提示确认 find /etc -name a -ok rm -r {} \
    4. find -inum 2222 根据文件inode进行文件查找
+
+### locate
+   1. locate从系统文件资料库中进行查找，所以速度很快，可作为find查找的补充
+   2. locate的限制
+      * 新创建的文件必须同步到文件资料库后才能查到（updatedb）
+      * 在/tmp文件下新创建的文件不能通过locate进行查找
+   3. locate -i 大小写不敏感的查找
+   4. yum -y install mlocate; updatedb; (安装locate命令)
      
    
 
