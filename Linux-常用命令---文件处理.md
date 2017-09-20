@@ -93,6 +93,14 @@ ls -li  查询文件的inode
    3. locate -i 大小写不敏感的查找
    4. yum -y install mlocate; updatedb; (安装locate命令)
      
+### which
+   1. 查找命令所在的目录，以及查看命令是否具有别名
+
+### whereis
+   1. 查看命令的绝对路径，以及帮助文档所在的路径
+### grep
+   1. grep -i 不区分大小写查找
+   2. grep -v # 屏蔽 # 所在行
    
 
 
