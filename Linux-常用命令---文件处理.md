@@ -115,4 +115,5 @@ ls -li  查询文件的inode
     2. passwd 更改用户密码
     3. who 查看当前登录用户信息 pts(表示远程登录), tty表示本地登录
     
-
+### 文件压缩命令
+   1. gzip 文件压缩. gunzip 文件解压 Note: gzip 只能压缩文件，并且不保留文件
