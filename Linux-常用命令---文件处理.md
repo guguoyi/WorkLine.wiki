@@ -145,3 +145,4 @@ ls -li  查询文件的inode
       6. 5 图形界面
       7. 6 重启
     * runlevel 查询当前运行级别
+    * logout 退出登陆
