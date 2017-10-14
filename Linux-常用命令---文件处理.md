@@ -117,3 +117,17 @@ ls -li  查询文件的inode
     
 ### 文件压缩命令
    1. gzip 文件压缩. gunzip 文件解压 Note: gzip 只能压缩文件，并且不保留文件
+
+### 常用网络命令
+   1. mail user 给用户发送邮件
+   2. last 统计所有用户的登陆信息，以及系统重启信息
+   3. lastlog 查看用户最近一次登陆的时间。 lastlog -u uid(查看某个指定用户登陆信息)
+   4. netstat 显示网络相关信息
+      * netstat -tlun 查询当前计算机下的占用的端口
+      * netstat -an  查询所有服务的网络信息
+      * netstat -rn 查询网关
+   5. setup 修改IP（redhat系列专用）
+      * service network restart 重启网络服务
+   6. 光盘挂载和卸载
+      1. mount 挂载 mount /dev/sr0 /mnt/cdrom
+      2. unmount /dev/sr0
