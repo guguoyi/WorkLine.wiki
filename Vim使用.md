@@ -39,3 +39,4 @@
       4. 注释多行 n1,n2s/^/#/g
       5.删除多行注释 n1,n2s/#//g
       6. :ab mail jadengu@qq.com 定义替换字符
+     * 配置快捷键文件 /root/.vimrc (Note: 当前用户的宿主目录)
