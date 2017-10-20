@@ -28,3 +28,13 @@
     * /string (set ic)搜索时不区分大小写
     * /%s/old/new/g 全文替换
     * /n1,n2s/old/new/g 替换n1-n2行的old为new
+### 使用技巧
+    * :r 可以把一个文件的内容导入到当前编辑的文件中
+    * !which ls 可以编辑文件的同时查看命令信息
+    * :r !date 可以将命令执行的结果插入到编辑文件中去
+    * 定义快捷方式
+      1. map ctrl+v+p I#<ESC> 定义插入注释快捷键
+      2. map ctrl+v+b 0x 取消注释快捷键
+      3. map ctrl+v+e email 快速插入email 
+      4. 注释多行 n1,n2s/^/#/g
+      5.删除多行注释 n1,n2s/#//g
