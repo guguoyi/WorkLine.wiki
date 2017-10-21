@@ -34,6 +34,26 @@
     1. rpm -V 包名 (查看软件包配置是否被修改)
     2. rpm2cpio coreutils-8.22-15.el7.x86_64.rpm | cpio -idv ./bin/ls (提取软件包中的ls命令到当前目录，该命令主要用来修复命令的误删除) 
 
+***
+* Yum 管理rpm软件包
+   * IP地址配置和网络Yum源
+     1. cd /etc/yum.repos.d  查看系统默认yum repo
+     2. yum 源配置文件信息 
+        1. [base] 容器名称 一定要放在 [] 里
+        2. name 容器说明可以自己定义
+        3. mirrorlist 镜像站点
+        4. baseurl yum源服务器地址
+        5. enable = 1 设置容器生效
+        6. gpgcheck = 1 数字证书生效
+        7. gpgkey 数字证书公钥文件保存位置
+* yum 命令
+  1. yum list 
+  2. yum search httpd 查看与httpd 服务相关的软件包
+  3. yum -y install 软件包安装
+  4. yum -y update 包名 软件包升级
+  5. yum -y remove 包名 软件包卸载 （Note: 会卸载相应的依赖包，谨慎使用）
+  6. 
+
 
 
     
