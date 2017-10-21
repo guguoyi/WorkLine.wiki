@@ -54,6 +54,11 @@
   5. yum -y remove 包名 软件包卸载 （Note: 会卸载相应的依赖包，谨慎使用）
   6. yum grouplist 查看软件包组
   7. yum groupinstall 组名
+***
+### 光盘yum源搭建
+  1. 挂载光盘 mount /dev/sr0 /mnt/cdroom
+  2. 重命名 etc/yum.repos.d/ CentOS-Base.repo 为 etc/yum.repos.d/ CentOS-Base.repo.bak 使网络源失效
+  3. 修改光盘yum 源配置文件
 
 
 
