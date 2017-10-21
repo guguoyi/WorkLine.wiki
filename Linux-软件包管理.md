@@ -52,7 +52,8 @@
   3. yum -y install 软件包安装
   4. yum -y update 包名 软件包升级
   5. yum -y remove 包名 软件包卸载 （Note: 会卸载相应的依赖包，谨慎使用）
-  6. 
+  6. yum grouplist 查看软件包组
+  7. yum groupinstall 组名
 
 
 
