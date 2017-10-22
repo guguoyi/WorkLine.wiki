@@ -59,7 +59,11 @@
   1. 挂载光盘 mount /dev/sr0 /mnt/cdroom
   2. 重命名 etc/yum.repos.d/ CentOS-Base.repo 为 etc/yum.repos.d/ CentOS-Base.repo.bak 使网络源失效
   3. 修改光盘yum 源配置文件
-
+***
+###源码包安装
+  1. .configure --prefix=/usr/local/name
+  2. make
+  3. make install
 
 
     
